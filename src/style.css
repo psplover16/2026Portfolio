@@ -1,0 +1,22 @@
+:root {
+  --bg: #0b1220;
+  --surface: #111a2e;
+  --border: #22304d;
+  --text: #e8eef7;
+  --muted: #a7b4c8;
+  --accent: #5ec8d8;
+  --accent-dim: #2c5a66;
+  --chip: #1a2740;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
