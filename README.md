@@ -74,6 +74,12 @@ Unity 2020.3 開發的經典下樓梯遊戲：玩家移動、地板生成管理�
 - 原始碼：https://github.com/psplover16/Unity_ChildrenDownStairs
 - 網頁版：https://psplover16.github.io/Unity_ChildrenDownStairs/
 
+### 8. 刑事教室 LinLaw（PHP + MySQL）
+職訓結訓專題，前後端未分離的 PHP + MySQL 全端網站，結合法律系背景：刑法條文依條號與內容搜尋、最新消息輪播、訪客留言、管理員登入與後台（輪播上傳、帳號管理、留言管理），Bootstrap + jQuery 前端。原主機與資料庫失效後，以原始碼反推資料表結構、用刑法 JSON 重建資料並重新部署。
+
+- 原始碼：https://github.com/psplover16/LinLaw
+- Demo：https://linlaw.kesug.com/
+
 ## 其他作品
 
 - **南京之旅離線手冊 PWA** — 7 天行程離線手冊，Service Worker 離線快取、日期分頁、大字體模式，純 HTML / CSS / JavaScript。

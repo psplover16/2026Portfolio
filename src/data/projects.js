@@ -94,6 +94,18 @@ export const projects = [
     demo: 'https://psplover16.github.io/Unity_ChildrenDownStairs/',
   },
   {
+    id: 'linlaw',
+    title: '刑事教室 LinLaw（PHP + MySQL）',
+    tagline: '職訓結訓專題：刑法條文查詢與管理後台，結合法律背景',
+    description:
+      '前後端未分離的 PHP + MySQL 全端網站：刑法條文依條號與內容搜尋（402 項）、最新消息輪播、訪客留言、管理員登入與後台（輪播上傳、帳號管理、留言管理），Bootstrap + jQuery 前端。原主機與資料庫已失效，2026 年以原始碼反推資料表結構、用刑法 JSON 重建資料後重新部署上線。',
+    tech: ['PHP', 'MySQL', 'PDO', 'Bootstrap', 'jQuery'],
+    category: 'web',
+    featured: true,
+    source: 'https://github.com/psplover16/LinLaw',
+    demo: 'https://linlaw.kesug.com/',
+  },
+  {
     id: 'nanjin',
     pwa: true,
     title: '南京之旅離線手冊 PWA',
